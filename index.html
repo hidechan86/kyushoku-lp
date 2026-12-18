@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学校給食の見積依頼を品目の一覧にして提出まで管理｜給食応札クラウド</title>
+<meta name="description" content="給食センター・自治体の見積依頼書（Excel・CSV）から品目の一覧を作り、仕入先への依頼書、返事・規格書の記録、提出前の確認、見積回答の Excel までを1つのサービスで。食品卸・食品メーカー向け。先行導入の会社を募集中。">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f4f7a">
+<link rel="canonical" href="https://kyushoku.den-den.jp/">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/screen-review.webp" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kyushoku.den-den.jp/">
+<meta property="og:title" content="給食応札クラウド｜学校給食の見積依頼を、提出まで1つのサービスで">
+<meta property="og:description" content="見積依頼書を入れると品目の一覧ができ、仕入先への依頼書・返事の記録・提出前の確認・見積回答の Excel まで進められます。食品卸・食品メーカー向け。">
+<meta property="og:image" content="https://kyushoku.den-den.jp/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="給食応札クラウド：学校給食の見積依頼を、品目の一覧にして提出まで追いかける">
+<meta property="og:site_name" content="給食応札クラウド">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="給食応札クラウド｜学校給食の見積依頼を、提出まで1つのサービスで">
+<meta name="twitter:description" content="見積依頼書を入れると品目の一覧ができ、仕入先への依頼書・返事の記録・提出前の確認・見積回答の Excel まで進められます。食品卸・食品メーカー向け。">
+<meta name="twitter:image" content="https://kyushoku.den-den.jp/assets/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://den-den.jp/#org","name":"株式会社DENDEN","url":"https://den-den.jp/","email":"masahide-murakami@den-den.jp","address":{"@type":"PostalAddress","addressRegion":"北海道","addressLocality":"札幌市北区","addressCountry":"JP"}},
+ {"@type":"WebPage","@id":"https://kyushoku.den-den.jp/#page","url":"https://kyushoku.den-den.jp/","name":"学校給食の見積依頼を品目の一覧にして提出まで管理｜給食応札クラウド","inLanguage":"ja","publisher":{"@id":"https://den-den.jp/#org"},"about":{"@id":"https://kyushoku.den-den.jp/#app"},"primaryImageOfPage":"https://kyushoku.den-den.jp/assets/screen-review.webp","dateModified":"2026-12-18"},
+ {"@type":"SoftwareApplication","@id":"https://kyushoku.den-den.jp/#app","name":"給食応札クラウド","url":"https://kyushoku.den-den.jp/","image":"https://kyushoku.den-den.jp/assets/og.png","inLanguage":"ja","audience":{"@type":"BusinessAudience","audienceType":"学校給食の食材を納める食品卸・食品メーカー"},"featureList":["見積依頼書（Excel・CSV）の品目の読み取り","原文と並べた1行ずつの確定","仕入先ごとの依頼書（Excel）とメールの下書き","返事・規格書・サンプルの記録","提出前の確認（未回答・規格書の未着・単位の違い）","見積回答の Excel・CSV の出力"],"applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"学校給食の見積依頼書を品目の一覧にし、仕入先への依頼書・返事の記録・提出前の確認・見積回答の Excel 出力までを行うサービス","provider":{"@id":"https://den-den.jp/#org"}},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"いま使っている販売管理のシステムはそのままですか。","acceptedAnswer":{"@type":"Answer","text":"そのままです。このサービスは、見積依頼を受けてから提出するまでの確認と依頼の作業だけを扱います。販売管理・在庫・受発注は置き換えません。"}},
+  {"@type":"Question","name":"自治体ごとに様式が違いますが、使えますか。","acceptedAnswer":{"@type":"Answer","text":"読み取りは、品名・規格・数量・単位などの見出しを探して行うので、見出しの行がある表なら、列の並びが違う Excel・CSV でも読めます。提出用の書類はまず標準の Excel で出し、自治体の指定の様式への書き写しは、実際の様式を見てから足していきます。すべての様式に対応しているわけではありません。"}},
+  {"@type":"Question","name":"PDF や FAX で届いた見積依頼書は読めますか。","acceptedAnswer":{"@type":"Answer","text":"いまは準備中です。AI で書き写す仕組みは作ってあり、FAX を通したような画像でどこまで正しく読めるかを、これから測ります。結果が出るまでは、品目を画面で手で足すか、Excel・CSV で取り込んでください。"}},
+  {"@type":"Question","name":"読み間違えたらどうなりますか。","acceptedAnswer":{"@type":"Answer","text":"読み取った品目は、人が原文と見比べて確定するまで、依頼書にも提出用の書類にも入りません。確定していない品目が残っている間は、案件を「提出済」にできません。読み取りで迷った行は、画面に注意として出します。アレルゲンや同等品かどうかの判断は、AI にさせていません。"}},
+  {"@type":"Question","name":"規格書やサンプルが届いたかも管理できますか。","acceptedAnswer":{"@type":"Answer","text":"できます。品目ごとに規格書・サンプルの要否を記録し、仕入先から届いたかを確かめられます。規格書やサンプルがまだ届いていない品目は、提出前の確認の一覧に出ます。"}},
+  {"@type":"Question","name":"パソコンに何かを入れる必要はありますか。","acceptedAnswer":{"@type":"Answer","text":"ありません。ブラウザで使うサービスです。依頼書と見積回答は Excel の形で出すので、いまお使いの Excel でそのまま開けます。"}},
+  {"@type":"Question","name":"預けた資料や単価は、ほかの会社に見られませんか。","acceptedAnswer":{"@type":"Answer","text":"会社ごとにデータを区切って保存し、画面とダウンロードのたびに、ログインした方の会社のデータかを確かめる作りにしています。"}}
+ ]}
+]}
+</script>
+<style>
+:root{--ink:#1d2430;--sub:#5b6474;--line:#e3e7ee;--bg:#f6f8fb;--main:#1f4f7a;--main2:#163a5a;--accent:#c4512a;--soft:#eaf1f8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo",sans-serif;color:var(--ink);background:#fff;line-height:1.85;font-size:16px;line-break:strict;-webkit-text-size-adjust:100%}
+a{color:var(--main)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand img{width:30px;height:30px}
+header nav{display:flex;gap:18px;margin-left:auto;font-size:14px}
+header nav a{color:var(--sub);text-decoration:none;white-space:nowrap}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:6px;white-space:nowrap}
+.btn.small{padding:8px 16px;font-size:14px}
+.btn.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
+.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:64px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.eyebrow{color:var(--main);font-weight:700;font-size:14px;margin:0 0 10px}
+h1{font-size:34px;line-height:1.45;margin:0 0 18px;letter-spacing:.01em}
+.nw{display:inline-block}
+.lead{color:var(--sub);margin:0 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero figure{margin:0}
+.shot{border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(20,40,70,.12);background:#fff;width:100%;aspect-ratio:14/9;object-fit:cover;object-position:left top}
+figcaption{font-size:13px;color:var(--sub);margin-top:8px}
+section{padding:64px 0}
+section.alt{background:var(--bg)}
+h2{font-size:26px;line-height:1.5;margin:0 0 12px}
+.sec-lead{color:var(--sub);margin:0 0 32px;max-width:760px}
+.pain{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:0;margin:0;list-style:none}
+.pain li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0;margin:0;list-style:none}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px 18px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--main);color:#fff;font-weight:700;font-size:14px;margin-bottom:8px}
+.steps h3{font-size:17px;margin:0 0 6px}
+.steps p{margin:0;font-size:14.5px;color:var(--sub)}
+.note{background:#fff8e6;border:1px solid #f0dca8;border-radius:8px;padding:14px 18px;font-size:14.5px;margin-top:24px}
+.gallery{display:grid;gap:36px}
+.gallery figure{margin:0;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+.gallery h3{font-size:19px;margin:0 0 8px}
+.gallery p{margin:0;color:var(--sub);font-size:15px}
+table.read{border-collapse:collapse;width:100%;max-width:760px;background:#fff}
+table.read th,table.read td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;font-size:15px}
+table.read th{background:var(--soft);width:34%}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.price{background:#fff;border:2px solid var(--main);border-radius:10px;padding:26px}
+.price .num{font-size:34px;font-weight:700;color:var(--main)}
+.price .num small{font-size:15px;color:var(--sub);font-weight:400}
+dl.faq{margin:0;max-width:820px}
+dl.faq dt{font-weight:700;margin-top:22px}
+dl.faq dt::before{content:"Q. ";color:var(--main)}
+dl.faq dd{margin:6px 0 0;color:var(--ink)}
+.contact{background:var(--main2);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#d6e2ee;max-width:700px;margin:0 auto 26px}
+.contact .mail{color:#fff;font-size:14px;margin-top:16px}
+footer{padding:32px 0;font-size:13.5px;color:var(--sub);border-top:1px solid var(--line)}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:860px){
+ header nav{display:none}
+ .hero .wrap,.plan,.gallery figure{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ h1{font-size:27px}
+}
+@media (max-width:520px){.pain,.steps{grid-template-columns:1fr} h2{font-size:22px} section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header class="site">
+ <div class="wrap">
+  <a class="brand" href="./"><img src="logo.svg" alt="" width="30" height="30">給食応札クラウド</a>
+  <nav aria-label="ページ内の案内"><a href="#flow">使い方の流れ</a><a href="#screens">画面</a><a href="#read">読める書類</a><a href="#plan">料金と始め方</a><a href="#faq">確かめておきたいこと</a></nav>
+  <a class="btn small" href="#contact">相談する</a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">学校給食の食材を納める、食品卸・食品メーカーの方へ</p>
+   <h1><span class="nw">学校給食の</span><span class="nw">見積依頼を、</span><span class="nw">品目の一覧にして</span><span class="nw">提出まで</span><span class="nw">追いかける</span></h1>
+   <p class="lead">見積依頼書の Excel・CSV を入れると、品目・規格・数量の一覧ができます。どの品目をどの仕入先に頼んだか、返事と規格書・サンプルが届いたかを案件ごとにまとめて見ながら、見積回答の Excel まで作れます。</p>
+   <div class="cta"><a class="btn" href="#contact">デモを見る（15分）</a><a class="btn ghost" href="#flow">使い方の流れ</a></div>
+  </div>
+  <figure>
+   <img class="shot" src="assets/screen-review.webp" width="1400" height="900" fetchpriority="high" alt="左に見積依頼書の原文、右に読み取った品目の一覧を並べた画面。品目ごとに確定のボタンがある">
+   <figcaption>原文と読み取った品目を並べて、1行ずつ確定する画面（表示はすべて架空のデータ）</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>見積の時期に、こんな作業が続いている会社のためのサービスです</h2>
+  <p class="sec-lead">複数の自治体・給食センターから、品目の多い見積依頼が届く。その全部を、仕入先に確かめてから提出する作業を想定しています。</p>
+  <ul class="pain">
+   <li>届いた見積依頼書を、自社の管理表に1行ずつ書き写している</li>
+   <li>品目ごとにメーカー・仕入先へ価格と規格書を頼み、返事をまた表に書き写している</li>
+   <li>「あの品目の規格書は届いていたか」を、担当者に聞かないと分からない</li>
+   <li>担当者が休むと、どの依頼にどこまで返事が来ているか誰も分からない</li>
+   <li>提出の直前に、単位の違いや回答の抜けに気づく</li>
+  </ul>
+ </div>
+</section>
+
+<section id="target">
+ <div class="wrap">
+  <h2>給食センター・共同調理場から届く、食材の見積依頼が対象です</h2>
+  <p class="sec-lead">学校給食の食材を、月ごとや学期ごとの見積で納めている会社を想定しています。</p>
+  <ul class="pain">
+   <li>依頼元：自治体の学校給食センター・共同調理場、学校、学校給食会など</li>
+   <li>品目：一般物資・冷凍食品・調味料・乾物・肉・魚・青果など、規格と数量が決まっている食材</li>
+   <li>使う会社：食品卸・食品メーカー・青果や精肉の納入業者</li>
+   <li>届く形：Excel・CSV の見積依頼書（PDF・FAX は準備中）</li>
+  </ul>
+ </div>
+</section>
+
+<section class="alt" id="flow">
+ <div class="wrap">
+  <h2>取り込みから見積回答の Excel まで、4つの手順で進めます</h2>
+  <p class="sec-lead">メールの送信や提出そのものは、これまでどおり御社の担当者が行います。サービスが受け持つのは、その間の書き写しと確認です。</p>
+  <ol class="steps">
+   <li><h3>取り込む</h3><p>届いた見積依頼書（Excel・CSV）を入れます。品名・規格・数量・単位の列と、件名・提出期限を探して読み取ります。</p></li>
+   <li><h3>確かめる</h3><p>原文と読み取った品目を並べて、1行ずつ確定します。迷った行には注意が出ます。</p></li>
+   <li><h3>頼む</h3><p>自社の商品と仕入先を割り当てると、仕入先ごとの依頼書（Excel）とメールの下書きができます。</p></li>
+   <li><h3>そろえて出す</h3><p>返事・規格書・サンプルを記録し、未回答や単位の違いを確かめてから、見積回答の Excel を出します。</p></li>
+  </ol>
+  <p class="note">人が確定するまで、読み取った品目は依頼書にも提出用の書類にも入りません。確定していない品目が残っている間は、案件を「提出済」にできません。</p>
+ </div>
+</section>
+
+<section id="screens">
+ <div class="wrap">
+  <h2>画面の例</h2>
+  <p class="sec-lead">デモ用の架空の会社・商品・数量で動かした画面です。画像を押すと、大きく表示します。</p>
+  <div class="gallery">
+   <figure>
+    <a href="assets/screen-requests.webp"><img class="shot" src="assets/screen-requests.webp" width="1400" height="900" alt="仕入先ごとの依頼書の一覧。版・品目数・回答希望日・送付済みの日時が並ぶ"></a>
+    <figcaption><h3>仕入先ごとの依頼書</h3><p>品目を割り当てた仕入先ごとに、依頼書の Excel を作ります。送ったあとに品目や数量を直して作り直すと新しい版になり、前の版で受けた返事は「要再確認」の印を付けて残ります。</p></figcaption>
+   </figure>
+   <figure>
+    <a href="assets/screen-final.webp"><img class="shot" src="assets/screen-final.webp" width="1400" height="1569" alt="提出準備の画面。品目ごとの見積単価・金額と、提出前に直すべき項目の一覧"></a>
+    <figcaption><h3>提出前の確認</h3><p>回答が選ばれていない品目、規格書が届いていない品目、単位が合わない品目を一覧にしてから、見積回答の Excel を出します。</p></figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="read">
+ <div class="wrap">
+  <h2>読み取れる見積依頼書</h2>
+  <p class="sec-lead">2026年12月時点の対応です。</p>
+  <table class="read">
+   <tr><th>Excel（.xlsx）・CSV</th><td>読み取れます。品名・数量などの見出しの行がある表なら、列の並びが自治体ごとに違っても、見出しの言葉から列を探します。1つの資料で 2,000行まで。</td></tr>
+   <tr><th>PDF・FAX（画像）</th><td>準備中です。AI で書き写す仕組みはあり、FAX を通したような画像でどこまで正しく読めるかを、これから測ります。</td></tr>
+   <tr><th>提出用の書類</th><td>標準の見積回答 Excel・CSV を出します。自治体の指定の様式への書き写しは、実際の様式を見てから足していきます。</td></tr>
+  </table>
+ </div>
+</section>
+
+<section id="plan">
+ <div class="wrap plan">
+  <div>
+   <h2>先行導入の会社を募集しています</h2>
+   <p>対象は、学校給食の食材を納めている食品卸・食品メーカーです。まず15分ほどでデモをお見せし、御社の見積の流れに合うかを一緒に確かめます。</p>
+   <p>試験導入の期間と条件は、ご相談のうえで書面にします。</p>
+  </div>
+  <div class="price">
+   <p style="margin:0 0 4px;font-weight:700">予定価格</p>
+   <p class="num" style="margin:0">月額 9,800円 <small>（税別）</small></p>
+   <p style="margin:10px 0 0;color:var(--sub);font-size:14.5px">先行導入の期間の料金と、扱う資料の数の上限は、ご相談のうえで決めます。</p>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="faq">
+ <div class="wrap">
+  <h2>導入の前に確かめておきたいこと</h2>
+  <dl class="faq">
+   <dt>いま使っている販売管理のシステムはそのままですか。</dt>
+   <dd>そのままです。このサービスは、見積依頼を受けてから提出するまでの確認と依頼の作業だけを扱います。販売管理・在庫・受発注は置き換えません。</dd>
+   <dt>自治体ごとに様式が違いますが、使えますか。</dt>
+   <dd>読み取りは、品名・規格・数量・単位などの見出しを探して行うので、見出しの行がある表なら、列の並びが違う Excel・CSV でも読めます。提出用の書類はまず標準の Excel で出し、自治体の指定の様式への書き写しは、実際の様式を見てから足していきます。すべての様式に対応しているわけではありません。</dd>
+   <dt>PDF や FAX で届いた見積依頼書は読めますか。</dt>
+   <dd>いまは準備中です。AI で書き写す仕組みは作ってあり、FAX を通したような画像でどこまで正しく読めるかを、これから測ります。結果が出るまでは、品目を画面で手で足すか、Excel・CSV で取り込んでください。</dd>
+   <dt>読み間違えたらどうなりますか。</dt>
+   <dd>読み取った品目は、人が原文と見比べて確定するまで、依頼書にも提出用の書類にも入りません。確定していない品目が残っている間は、案件を「提出済」にできません。読み取りで迷った行は、画面に注意として出します。アレルゲンや同等品かどうかの判断は、AI にさせていません。</dd>
+   <dt>規格書やサンプルが届いたかも管理できますか。</dt>
+   <dd>できます。品目ごとに規格書・サンプルの要否を記録し、仕入先から届いたかを確かめられます。規格書やサンプルがまだ届いていない品目は、提出前の確認の一覧に出ます。</dd>
+   <dt>パソコンに何かを入れる必要はありますか。</dt>
+   <dd>ありません。ブラウザで使うサービスです。依頼書と見積回答は Excel の形で出すので、いまお使いの Excel でそのまま開けます。</dd>
+   <dt>預けた資料や単価は、ほかの会社に見られませんか。</dt>
+   <dd>会社ごとにデータを区切って保存し、画面とダウンロードのたびに、ログインした方の会社のデータかを確かめる作りにしています。</dd>
+  </dl>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <h2>デモのご相談</h2>
+  <p>見積の時期と、1件あたりの品目の数、いまの管理のしかたを書いてお送りください。15分のデモの日程をご相談します。</p>
+  <a class="btn" href="mailto:masahide-murakami@den-den.jp?subject=%E7%B5%A6%E9%A3%9F%E5%BF%9C%E6%9C%AD%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%AE%E3%83%87%E3%83%A2%E5%B8%8C%E6%9C%9B">メールで相談する</a>
+  <p class="mail">masahide-murakami@den-den.jp（株式会社DENDEN 村上）</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>運営：<a href="https://den-den.jp/">株式会社DENDEN</a>（北海道札幌市北区）</div>
+  <div><a href="https://kensaku.den-den.jp/">入札公告の自動入力 Kensaku Cloud</a>　<a href="https://den-den.jp/privacy">プライバシーポリシー</a></div>
+ </div>
+</footer>
+</body>
+</html>
