@@ -1,3 +1,3 @@
 User-Agent: *
 Allow: /
-Sitemap: https://kyushoku.den-den.jp/sitemap.xml
+Sitemap: https://kyushoku-cloud.den-den.jp/sitemap.xml
