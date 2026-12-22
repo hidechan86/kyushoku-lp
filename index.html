@@ -110,6 +110,20 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 }
 @media (max-width:520px){.pain,.steps{grid-template-columns:1fr} h2{font-size:22px} section{padding:48px 0}}
 </style>
+<!-- Google tag (gtag.js)：会社サイト・Kensaku Cloud と同じ GA4。個人を特定する値は送らない -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0F3BQCRS3W"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-0F3BQCRS3W');
+document.addEventListener('click',function(e){
+ var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;
+ var h=a.getAttribute('href')||'';
+ try{
+  if(h.indexOf('mailto:')===0)gtag('event','mailto_click',{lead_type:'kyushoku_demo_mail',site:'kyushoku_lp'});
+  else if(h==='#contact')gtag('event','contact_cta_click',{site:'kyushoku_lp'});
+ }catch(err){}
+});
+</script>
 </head>
 <body>
 <header class="site">
