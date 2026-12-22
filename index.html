@@ -121,6 +121,7 @@ document.addEventListener('click',function(e){
  try{
   if(h.indexOf('mailto:')===0)gtag('event','mailto_click',{lead_type:'kyushoku_demo_mail',site:'kyushoku_lp'});
   else if(h==='#contact')gtag('event','contact_cta_click',{site:'kyushoku_lp'});
+  else if(h.indexOf('https://den-den.jp/materials/')===0)gtag('event','form_cta_click',{site:'kyushoku_lp'});
  }catch(err){}
 });
 </script>
@@ -261,8 +262,8 @@ document.addEventListener('click',function(e){
  <div class="wrap">
   <h2>デモのご相談</h2>
   <p>見積の時期と、1件あたりの品目の数、いまの管理のしかたを書いてお送りください。15分のデモの日程をご相談します。</p>
-  <a class="btn" href="mailto:masahide-murakami@den-den.jp?subject=%E7%B5%A6%E9%A3%9F%E5%BF%9C%E6%9C%AD%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%AE%E3%83%87%E3%83%A2%E5%B8%8C%E6%9C%9B">メールで相談する</a>
-  <p class="mail">masahide-murakami@den-den.jp（株式会社DENDEN 村上）</p>
+  <a class="btn" href="https://den-den.jp/materials/kyushoku-cloud?from=kyushoku_lp">フォームでデモを相談する</a>
+  <p class="mail">メールでも受け付けます：<a href="mailto:masahide-murakami@den-den.jp?subject=%E7%B5%A6%E9%A3%9F%E5%BF%9C%E6%9C%AD%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%AE%E3%83%87%E3%83%A2%E5%B8%8C%E6%9C%9B" style="color:#fff">masahide-murakami@den-den.jp</a>（株式会社DENDEN 村上）</p>
  </div>
 </section>
 </main>
